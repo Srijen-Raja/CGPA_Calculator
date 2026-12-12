@@ -6,7 +6,7 @@
   },
   {
     "id": "MATH U101",
-    "title": "Multivaiable Calculus",
+    "title": "Multivariable Calculus",
     "ch": 10
   },
   {
@@ -53,5 +53,15 @@
     "id": "BITS F104",
     "title": "Foundations Of Measurement And Experimentation",
     "ch": 6
+  },
+  {
+    "id": "MATH U113",
+    "title": "Probability and Statistics",
+    "ch": 12
+  },
+  {
+    "id": "EEE U111",
+    "title": "Electrical Sciences",
+    "ch": 10
   }
 ]
