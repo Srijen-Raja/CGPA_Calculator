@@ -28,7 +28,7 @@ void saveImageWeb(Uint8List bytes, String filename) {
   // html.Url.revokeObjectUrl(url);
 }
 
-const int earliestBatch = 24;
+const int earliestBatch = 23;
 
 // Batches from this one onwards have no curriculum of their own yet, so they
 // start with an empty course list in every semester.
